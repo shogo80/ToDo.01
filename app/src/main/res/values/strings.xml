@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ToDo</string>
+
+    <!-- リスト画面用 -->
+    <string name="tv_title_list">ToDoリスト</string>
+    <string name="menu_new">新規</string>
+    <string name="tv_row_text1">タスク名</string>
+    <string name="tv_row_text2">期限: %1$s</string>
+    <string name="today_deadline">今日</string>
+    <string name="unset_deadline">未設定</string>
+    <string name="date_format">yyyy年MM月dd日</string>
+    <string name="menu_list_all">すべて</string>
+    <string name="menu_list_complete">完了</string>
+    <string name="menu_list_incomplete">未完了</string>
+    <string name="menu_filter_title">フィルタ</string> <!-- 追加 -->
+
+    <!-- 編集画面用 -->
+    <string name="tv_title_edit">タスク情報編集</string>
+    <string name="tv_title_insert">タスク情報登録</string>
+    <string name="tv_input_name">タスク名：</string>
+    <string name="tv_input_deadline">期限：</string>
+    <string name="tv_input_done">完了：</string>
+    <string name="tv_input_note">タスクの詳細</string>
+    <string name="menu_save">更新</string>
+    <string name="menu_insert">登録</string>
+    <string name="bt_back">戻る</string>
+    <string name="menu_delete">削除</string>
+
+    <!-- バリデーション・メッセージ -->
+    <string name="msg_validation_name">タスクを入力してください。</string>
+    <string name="msg_validation_deadline">日付の形式が無効です（YYYY-MM-DDを使用してください）。</string>
+
+    <!-- ダイアログ -->
+    <string name="dlg_delete_title">削除確認ダイアログ</string>
+    <string name="dlg_delete_msg">本当に削除しますか？</string>
+    <string name="dlg_bt_ok">OK</string>
+    <string name="dlg_bt_cancel">キャンセル</string>
+
+    <!-- 表示用テキスト -->
+    <string name="tv_deadline_text">なし</string>
+
+    <!-- トーストメッセージ -->
+    <string name="dlg_toast_save">タスク情報が保存されました。</string>
+    <string name="dlg_toast_delete">タスク情報が削除されました。</string>
+    <string name="dlg_toast_cancel">削除がキャンセルされました。</string>
+    <string name="msg_save_error">タスク情報の保存に失敗しました。もう一度操作を行ってください。</string>
+    <string name="msg_delete_error">タスク情報の削除に失敗しました。もう一度操作を行ってください。</string>
+    <string name="msg_task_not_found">タスクが見つかりません。</string>
+
+    <!-- アクセシビリティ -->
+    <string name="switch_done_description">タスクの完了状態を切り替える</string>
+</resources>
